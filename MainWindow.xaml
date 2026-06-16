@@ -1,0 +1,47 @@
+﻿<Window x:Class="PIZDAAAA.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PIZDAAAA"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="730" Width="1080" WindowStartupLocation="CenterScreen" ResizeMode="CanMinimize">
+    <Grid Background="#FF252424" Margin="-254,-62,-319,-6">
+        <Rectangle HorizontalAlignment="Left" Height="423" Margin="452,160,0,0" Stroke="Black" VerticalAlignment="Top" Width="731" Fill="#FF292828"/>
+        <Label Content="Создание аккаунта" HorizontalAlignment="Left" Margin="692,213,0,0" VerticalAlignment="Top" Width="252" Foreground="White" FontSize="24"/>
+        <Label Content="Ваш логин будет использоваться для входа в аккаунт" HorizontalAlignment="Left" Margin="544,260,0,0" VerticalAlignment="Top" Width="548" Foreground="White" FontSize="19" Height="41"/>
+        <TextBox x:Name="LoginAvtr" HorizontalAlignment="Left" Margin="680,311,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="202" TextChanged="TextBox_TextChanged_1" Background="#FF3C3B3B" Foreground="White" Height="29
+                 " FontSize="20"/>
+        <Image Margin="645,286,989,496" Source="/Image6.png" Stretch="Fill"/>
+        <Button Content="Уже есть аккаунт" HorizontalAlignment="Left" Margin="856,487,0,0" VerticalAlignment="Top" Width="148" Click="Button_Click" Height="30">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="10"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Label Content="Нажимая «Подтвердить», вы принимаете пользовательское соглашение и политику конфиденциальности" HorizontalAlignment="Left" Margin="531,531,0,0" VerticalAlignment="Top" Width="574" Foreground="#FFB7B3B3" FontSize="11" Height="42"/>
+        <Button x:Name="Accept" Content="Подтвердить" HorizontalAlignment="Left" Margin="606,487,0,0" VerticalAlignment="Top" Width="140" Click="Button_Click_1" Height="30">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="10"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Label Content="Введите логин" HorizontalAlignment="Left" Margin="462,311,0,0" VerticalAlignment="Top" Width="137" Foreground="White" FontSize="18"/>
+        <TextBox x:Name="Pass" HorizontalAlignment="Left" Margin="678,363,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="202" TextChanged="TextBox_TextChanged_1" Background="#FF3C3B3B" Foreground="White" RenderTransformOrigin="0.5,0.5" Height="29" FontSize="20">
+            <TextBox.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform AngleX="0.018"/>
+                    <RotateTransform/>
+                    <TranslateTransform X="1.065"/>
+                </TransformGroup>
+            </TextBox.RenderTransform>
+        </TextBox>
+        <Label Content="Введите пароль" HorizontalAlignment="Left" Margin="462,363,0,0" VerticalAlignment="Top" Width="147" Foreground="White" FontSize="18"/>
+        <Label Content="Введите email" HorizontalAlignment="Left" Margin="462,421,0,0" VerticalAlignment="Top" Width="137" Foreground="White" FontSize="18"/>
+        <TextBox x:Name="email" HorizontalAlignment="Left" Margin="680,411,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="202" TextChanged="TextBox_TextChanged_1" Background="#FF3C3B3B" Foreground="White" Height="29" FontSize="20"/>
+        <Image Margin="770,179,826,548" Source="/icons8-barbell-48.png"/>
+    </Grid>
+</Window>

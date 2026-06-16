@@ -1,0 +1,56 @@
+﻿<Window x:Class="PIZDAAAA.Cabinet"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PIZDAAAA"
+        mc:Ignorable="d"
+        Title="Cabinet" Height="450" Width="800" WindowStartupLocation="CenterScreen" ResizeMode="CanMinimize">
+    <Grid>
+        <Rectangle HorizontalAlignment="Center" Height="29" Stroke="Black" VerticalAlignment="Top" Width="800" Fill="#FF1114CC"/>
+        <Rectangle HorizontalAlignment="Center" Height="405" Margin="0,29,0,0" Stroke="Black" VerticalAlignment="Top" Width="800" Fill="#FF48BFF1"/>
+        <Label Content="Личный кабинет" HorizontalAlignment="Left" Margin="41,3,0,0" VerticalAlignment="Top" Width="183" Foreground="White"/>
+        <Label Content="3.Позволение посмотреть когда была произведена регистрация, куплен первый абонемент, срок годности абонемента." HorizontalAlignment="Left" VerticalAlignment="Top" Height="53" Width="620" Foreground="Red" Margin="170,209,0,0"/>
+        <Image HorizontalAlignment="Left" Height="26" Margin="10,2,0,0" VerticalAlignment="Top" Width="40" Source="/icons8-member-48.png"/>
+        <Rectangle HorizontalAlignment="Left" Height="455" Margin="0,28,0,0" Stroke="Black" VerticalAlignment="Top" Width="170" Fill="#FF3213A2"/>
+        <Button Content="Сбросить данные" HorizontalAlignment="Left" Margin="1,135,0,0" VerticalAlignment="Top" Width="169" Background="#FF13FAFF" Click="Button_Click" >
+            <Button.Resources>
+                <Style TargetType="{x:Type Border}">
+                    <Setter Property="CornerRadius" Value="10"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Button Content="Аналитика тренировок" HorizontalAlignment="Left" Margin="1,169,0,0" VerticalAlignment="Top" Width="169" Background="#FF13FAFF" >
+            <Button.Resources>
+                <Style TargetType="{x:Type Border}">
+                    <Setter Property="CornerRadius" Value="10"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Label Content="Имя пользователя" HorizontalAlignment="Left" Margin="30,34,0,0" VerticalAlignment="Top" Foreground="White"/>
+        <TextBox HorizontalAlignment="Left" Margin="10,65,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="151" Background="DeepSkyBlue">
+            <TextBox.Resources>
+                <Style TargetType="{x:Type Border}">
+                    <Setter Property="CornerRadius" Value="10"/>
+                </Style>
+            </TextBox.Resources>
+        </TextBox>
+        <Image HorizontalAlignment="Left" Height="27" Margin="7,34,0,0" VerticalAlignment="Top" Width="23" Source="/icons8-profile-48.png"/>
+        <Label Content="Статус абонемента:" HorizontalAlignment="Left" Margin="0,96,0,0" VerticalAlignment="Top" Foreground="White"/>
+        <Label Content="Активна" HorizontalAlignment="Left" Margin="117,96,0,0" VerticalAlignment="Top" Foreground="#FF00FF1B"/>
+        <Button Content="Информация о здоровье" HorizontalAlignment="Left" Margin="0,202,0,0" VerticalAlignment="Top" Width="169" Background="#FF13FAFF" >
+            <Button.Resources>
+                <Style TargetType="{x:Type Border}">
+                    <Setter Property="CornerRadius" Value="10"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Button Content="Продлить абонемент" HorizontalAlignment="Left" Margin="0,236,0,0" VerticalAlignment="Top" Width="169" Background="#FF13FAFF" Click="Button_Click" >
+            <Button.Resources>
+                <Style TargetType="{x:Type Border}">
+                    <Setter Property="CornerRadius" Value="10"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+    </Grid>
+</Window>
